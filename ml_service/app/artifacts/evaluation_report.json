@@ -1,0 +1,23 @@
+{
+  "rows": 2200,
+  "classes": 22,
+  "features": [
+    "N",
+    "P",
+    "K",
+    "temperature",
+    "humidity",
+    "ph",
+    "rainfall"
+  ],
+  "feature_schema_version": "numeric-soil-and-seasonal-climate-v1",
+  "evaluation_method": "stratified group 80/20 holdout grouped by exact feature vector",
+  "random_state": 42,
+  "training_rows": 1760,
+  "test_rows": 440,
+  "overlapping_feature_groups": 0,
+  "accuracy": 0.9954545454545455,
+  "macro_precision": 0.9954545454545454,
+  "macro_recall": 0.9954545454545454,
+  "macro_f1": 0.9954545454545454
+}

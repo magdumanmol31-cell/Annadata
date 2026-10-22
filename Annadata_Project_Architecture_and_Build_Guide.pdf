@@ -1,0 +1,1192 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Length 2176 >>
+stream
+0.17 0.35 0.27 rg
+BT /F2 9 Tf 56 805 Td (ANNADATA | PROJECT ARCHITECTURE AND BUILD GUIDE) Tj ET
+0.77 0.82 0.78 RG 0.6 w
+56 794 m 539 794 l S
+0 0 0 rg
+0.12 0.32 0.24 rg
+BT /F2 29 Tf 56.0 770.0 Td (ANNADATA) Tj ET
+0 0 0 rg
+0.15 0.20 0.17 rg
+BT /F2 16 Tf 56.0 732.0 Td (Application Architecture, Product Decisions, and Build Prompt) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 11 Tf 56.0 708.0 Td (Interview-ready technical overview and a reusable instruction prompt for) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 11 Tf 56.0 692.0 Td (continuing development of the existing project.) Tj ET
+0 0 0 rg
+0.35 0.38 0.36 rg
+BT /F1 9 Tf 56.0 672.0 Td (Prepared: 21 October 2026) Tj ET
+0 0 0 rg
+0.12 0.32 0.24 rg
+BT /F2 13 Tf 56.0 646.0 Td (Important product framing) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 621.9 Td (The current crop feature is a regional historical shortlist, not an ML model) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 607.9 Td (predicting crop success on an individual farm. It ranks crop candidates using) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 593.9 Td (district-season yield history. N/P/K and pH are optional and are not used to) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 579.9 Td (rank the shortlist. The bundled district data ends in crop-year 2022-23. These) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 565.9 Td (limitations should be stated clearly in product demos and interviews.) Tj ET
+0 0 0 rg
+0.12 0.32 0.24 rg
+BT /F2 13 Tf 56.0 539.9 Td (Contents) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 515.7 Td (- 1. Reusable continuation prompt) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 497.7 Td (- 2. System architecture) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 479.7 Td (- 3. Recommendation request and response flow) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 461.7 Td (- 4. Data, security, and product decisions) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 443.7 Td (- 5. Interview presentation script) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 425.7 Td (- 6. Suggested roadmap and talking points) Tj ET
+0 0 0 rg
+0.65 0.68 0.66 RG 0.5 w
+56 42 m 539 42 l S
+0.30 0.34 0.31 rg
+BT /F1 8 Tf 56 27 Td (Annadata project guide | 21 Oct 2026) Tj ET
+BT /F1 8 Tf 479 27 Td (Page 1 of 12) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 28 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 748 >>
+stream
+0.17 0.35 0.27 rg
+BT /F2 9 Tf 56 805 Td (ANNADATA | PROJECT ARCHITECTURE AND BUILD GUIDE) Tj ET
+0.77 0.82 0.78 RG 0.6 w
+56 794 m 539 794 l S
+0 0 0 rg
+0.12 0.32 0.24 rg
+BT /F2 19 Tf 56.0 762.0 Td (1. Reusable prompt for continuing the application) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 728.5 Td (Paste the prompt below into Copilot Chat in the Annadata repository. It) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 714.5 Td (instructs the coding agent to inspect the existing implementation before) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 700.5 Td (changing it.) Tj ET
+0 0 0 rg
+0.65 0.68 0.66 RG 0.5 w
+56 42 m 539 42 l S
+0.30 0.34 0.31 rg
+BT /F1 8 Tf 56 27 Td (Annadata project guide | 21 Oct 2026) Tj ET
+BT /F1 8 Tf 479 27 Td (Page 2 of 12) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 28 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 7901 >>
+stream
+0.17 0.35 0.27 rg
+BT /F2 9 Tf 56 805 Td (ANNADATA | PROJECT ARCHITECTURE AND BUILD GUIDE) Tj ET
+0.77 0.82 0.78 RG 0.6 w
+56 794 m 539 794 l S
+0 0 0 rg
+0.95 0.96 0.94 rg
+52 4.0 491 771.0 re f
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 770.0 Td (Act as a senior full-stack engineer and applied ML engineer working in the) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 759.0 Td (existing Annadata repository.) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 748.0 Td () Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 737.0 Td (First inspect the repository structure, current implementation, migrations, tests,) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 726.0 Td (and documentation. Treat the code as the source of truth; do not assume features) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 715.0 Td (are complete just because a dashboard card exists. Preserve existing working) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 704.0 Td (behavior and make incremental, tested changes rather than rewriting the) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 693.0 Td (application.) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 682.0 Td () Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 671.0 Td (Current stack:) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 660.0 Td (- Frontend: React, TypeScript, Vite.) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 649.0 Td (- Authentication, database, and private file storage: Supabase.) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 638.0 Td (- API: Python FastAPI in ml_service.) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 627.0 Td (- Crop shortlist: deterministic analysis of the bundled DES/APY district-season) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 616.0 Td (yield data. It is NOT a trained farm-level prediction model.) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 605.0 Td (- Frontend pages/components include authentication, farm setup and management,) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 594.0 Td (farmer dashboard, crop recommendation form/results, and farm expenses.) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 583.0 Td (- Supabase migrations are in supabase/migrations.) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 572.0 Td () Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 561.0 Td (Important product and data constraints:) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 550.0 Td (1. Crop recommendations are a regional historical shortlist ranked by median) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 539.0 Td (district yield from the latest five available crop-years for the chosen season. A) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 528.0 Td (crop needs at least three valid positive crop-year observations.) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 517.0 Td (2. N/P/K and pH are optional. Do not use them to rank crops, clip or convert soil) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 506.0 Td (values, or imply they influence these suggestions.) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 495.0 Td (3. Do not describe regional historical yield as the farmer's predicted yield, a) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 484.0 Td (probability of success, profit forecast, or guarantee.) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 473.0 Td (4. The bundled district dataset currently ends in 2022-23. Make that limitation) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 462.0 Td (visible where relevant; do not claim data is current.) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 451.0 Td (5. High-water-demand crops may be excluded when the farm has no recorded water) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 440.0 Td (source or irrigation. A recorded source does not prove adequate seasonal water) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 429.0 Td (quantity.) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 418.0 Td (6. Crop-trial records are collected for future evaluation. They do not) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 407.0 Td (automatically train or update a model.) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 396.0 Td (7. Only propose a trained farm-level ML model if suitable farm-level trial data) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 385.0 Td (has been established and evaluated. Otherwise keep the regional shortlist and) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 374.0 Td (describe its limits clearly.) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 363.0 Td () Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 352.0 Td (Implement the next incomplete user-facing capability you find, in this order:) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 341.0 Td (- Finish reliable farm and account flows, including loading/error/empty states and) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 330.0 Td (edit/delete behavior.) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 319.0 Td (- Finish expense tracking with validation, useful filtering/summaries, and) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 308.0 Td (farm-scoped persistence.) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 297.0 Td (- Improve crop recommendations/results so the separate results page is clear,) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 286.0 Td (accessible, and honest about data sources, years, limitations, and water needs.) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 275.0 Td (- Improve crop-trial capture and add useful farm outcome history without claiming) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 264.0 Td (it retrains the recommendation logic.) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 253.0 Td (- Connect other dashboard services only when they have a working backend/data) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 242.0 Td (source; label previews or unavailable services honestly.) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 231.0 Td () Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 220.0 Td (Engineering requirements:) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 209.0 Td (- Follow existing React/TypeScript, FastAPI, Supabase, CSS, and localization) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 198.0 Td (patterns.) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 187.0 Td (- Use Supabase row-level security and ensure every record is scoped to the) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 176.0 Td (authenticated user and farm.) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 165.0 Td (- Keep secrets server-side. Never read, print, commit, or expose environment-file) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 154.0 Td (values. Frontend VITE_* values are public configuration only, not secrets.) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 143.0 Td (- Validate API inputs and file uploads; return explicit, useful errors rather than) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 132.0 Td (silent fallbacks.) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 121.0 Td (- Keep soil report uploads private and size/type-limited.) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 110.0 Td (- Add or update focused frontend and backend tests for behavior changes, plus) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 99.0 Td (migration changes when required.) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 88.0 Td (- Run the smallest relevant tests, then frontend build/type-check and lint when) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 77.0 Td (frontend code changes.) Tj ET
+0 0 0 rg
+0.65 0.68 0.66 RG 0.5 w
+56 42 m 539 42 l S
+0.30 0.34 0.31 rg
+BT /F1 8 Tf 56 27 Td (Annadata project guide | 21 Oct 2026) Tj ET
+BT /F1 8 Tf 479 27 Td (Page 3 of 12) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 28 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 941 >>
+stream
+0.17 0.35 0.27 rg
+BT /F2 9 Tf 56 805 Td (ANNADATA | PROJECT ARCHITECTURE AND BUILD GUIDE) Tj ET
+0.77 0.82 0.78 RG 0.6 w
+56 794 m 539 794 l S
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 770.0 Td (- Update directly related documentation.) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 759.0 Td (- Avoid unrelated refactors, dependency changes, or changes to the) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 748.0 Td (recommendation's scientific claims.) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 737.0 Td (- Before finishing, summarize: files changed, behavior delivered, tests/build/lint) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 726.0 Td (run and their results, remaining limitations, and exact local run instructions.) Tj ET
+0 0 0 rg
+0.65 0.68 0.66 RG 0.5 w
+56 42 m 539 42 l S
+0.30 0.34 0.31 rg
+BT /F1 8 Tf 56 27 Td (Annadata project guide | 21 Oct 2026) Tj ET
+BT /F1 8 Tf 479 27 Td (Page 4 of 12) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 28 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 5564 >>
+stream
+0.17 0.35 0.27 rg
+BT /F2 9 Tf 56 805 Td (ANNADATA | PROJECT ARCHITECTURE AND BUILD GUIDE) Tj ET
+0.77 0.82 0.78 RG 0.6 w
+56 794 m 539 794 l S
+0 0 0 rg
+0.12 0.32 0.24 rg
+BT /F2 19 Tf 56.0 762.0 Td (2. System architecture) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 728.5 Td (The application is a browser-based farmer workflow with a TypeScript frontend,) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 714.5 Td (Supabase managed backend services, and a Python API for crop recommendations and) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 700.5 Td (soil-report parsing.) Tj ET
+0 0 0 rg
+0.12 0.32 0.24 rg
+BT /F2 13 Tf 56.0 674.5 Td (High-level component map) Tj ET
+0 0 0 rg
+0.95 0.96 0.94 rg
+52 390.4 491 265.0 re f
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 650.4 Td (Farmer browser) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 639.4 Td (  |) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 628.4 Td (  v) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 617.4 Td (React + TypeScript + Vite) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 606.4 Td (  |-- Auth and session ---------------------> Supabase Auth) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 595.4 Td (  |-- Farm profiles / expenses ------------> Supabase Postgres + RLS) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 584.4 Td (  |-- Private soil report files ------------> Supabase Storage + policies) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 573.4 Td (  |-- Crop recommendation request ----------> FastAPI crop service) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 562.4 Td (                                                |-- Verify Supabase access token) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 551.4 Td (                                                |-- Verify farm ownership) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 540.4 Td (                                                |-- Parse soil report uploads) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 529.4 Td (                                                |-- Rank district/season yield) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 518.4 Td (history) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 507.4 Td (                                                |-- Add separate weather / market) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 496.4 Td (context) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 485.4 Td (                                                |       |-- DES/APY regional data) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 474.4 Td (                                                |       |-- Weather provider) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 463.4 Td (                                                |       `-- Agmarknet observations) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 452.4 Td (                                                `-- Return shortlist + evidence +) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 441.4 Td (limits) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 430.4 Td (                                                        |) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 419.4 Td (                                                        v) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 408.4 Td (                                      Separate crop results page) Tj ET
+0 0 0 rg
+0.12 0.32 0.24 rg
+BT /F2 13 Tf 56.0 380.4 Td (Frontend responsibilities) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 356.2 Td (- App.tsx coordinates authentication state, farm loading/selection, and) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 342.2 Td (dashboard views.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 324.2 Td (- Auth.tsx provides email and configured phone authentication and Google OAuth) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 310.2 Td (through Supabase. Farmer ID verification is not connected to a provider.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 292.2 Td (- FarmSetup.tsx creates or edits farm profiles and uses an Indian PIN-code) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 278.2 Td (lookup to help fill location fields.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 260.2 Td (- FarmerDashboard.tsx presents farm services and manages transitions to) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 246.2 Td (recommendation and expense experiences. Crop-page state uses browser history;) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 232.2 Td (a full routing library is not used.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 214.2 Td (- CropRecommendation.tsx accepts a season and optional soil values, uploads) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 200.2 Td (reports for extraction, and submits the request.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 182.2 Td (- CropRecommendationResults.tsx displays the regional shortlist with context) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 168.2 Td (and permits recording actual planting/harvest outcomes.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 150.2 Td (- ExpenseTracker.tsx manages farm expense records.) Tj ET
+0 0 0 rg
+0.12 0.32 0.24 rg
+BT /F2 13 Tf 56.0 124.2 Td (Backend and persistence responsibilities) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 100.1 Td (- FastAPI in ml_service/app/main.py exposes health, soil-report extraction,) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 86.1 Td (and recommendation endpoints.) Tj ET
+0 0 0 rg
+0.65 0.68 0.66 RG 0.5 w
+56 42 m 539 42 l S
+0.30 0.34 0.31 rg
+BT /F1 8 Tf 56 27 Td (Annadata project guide | 21 Oct 2026) Tj ET
+BT /F1 8 Tf 479 27 Td (Page 5 of 12) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 28 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 12 0 R >>
+endobj
+14 0 obj
+<< /Length 969 >>
+stream
+0.17 0.35 0.27 rg
+BT /F2 9 Tf 56 805 Td (ANNADATA | PROJECT ARCHITECTURE AND BUILD GUIDE) Tj ET
+0.77 0.82 0.78 RG 0.6 w
+56 794 m 539 794 l S
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 770.0 Td (- Supabase Auth identifies the signed-in user; the API validates the bearer) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 756.0 Td (token for protected endpoints.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 738.0 Td (- Supabase Postgres stores farms, expenses, and crop-trial snapshots. Row) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 724.0 Td (Level Security scopes access by user and farm ownership.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 706.0 Td (- Private Supabase Storage holds soil reports in user-scoped paths with) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 692.0 Td (upload/read policies.) Tj ET
+0 0 0 rg
+0.65 0.68 0.66 RG 0.5 w
+56 42 m 539 42 l S
+0.30 0.34 0.31 rg
+BT /F1 8 Tf 56 27 Td (Annadata project guide | 21 Oct 2026) Tj ET
+BT /F1 8 Tf 479 27 Td (Page 6 of 12) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 28 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 14 0 R >>
+endobj
+16 0 obj
+<< /Length 4591 >>
+stream
+0.17 0.35 0.27 rg
+BT /F2 9 Tf 56 805 Td (ANNADATA | PROJECT ARCHITECTURE AND BUILD GUIDE) Tj ET
+0.77 0.82 0.78 RG 0.6 w
+56 794 m 539 794 l S
+0 0 0 rg
+0.12 0.32 0.24 rg
+BT /F2 19 Tf 56.0 762.0 Td (3. Recommendation request and response flow) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 728.5 Td (1. The frontend gets the current Supabase access token and POSTs farm_id,) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 714.5 Td (season, and optional N/P/K/pH to FastAPI.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 696.5 Td (2. FastAPI validates that token with Supabase Auth. It fetches the farm by both) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 682.5 Td (farm ID and authenticated user ID, so another user cannot access it by guessing) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 668.5 Td (its ID.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 650.5 Td (3. The service maps the selected season to DES/APY records: Kharif and Rabi map) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 636.5 Td (to corresponding seasons; Zaid maps to Summer. It fetches district history and) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 622.5 Td (separate weather/market context.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 604.5 Td (4. regional_crop_shortlist in yield_prediction.py filters the bundled compressed) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 590.5 Td (DES/APY table by state, district, and season, then selects the latest five) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 576.5 Td (district crop-years available for that location.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 558.5 Td (5. A crop needs at least three positive yield observations in those selected) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 544.5 Td (crop-years. The service calculates its median annual yield and ranks candidates.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 530.5 Td (Aggregate Other categories are excluded.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 512.5 Td (6. Water-demand rules are applied separately: high-water-demand candidates are) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 498.5 Td (omitted if the farm has no recorded water source or irrigation. Recorded access) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 484.5 Td (does not prove adequate water quantity.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 466.5 Td (7. Weather risk and market observations are separate context, not hidden ranking) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 452.5 Td (inputs. Observed prices are not described as harvest-price forecasts.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 434.5 Td (8. The API returns crops, historical median, observed years, source, and) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 420.5 Td (limitations. Legacy classifier scores/probabilities are null and do not rank) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 406.5 Td (results.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 388.5 Td (9. If the farmer records planting and harvest, the system stores an outcome) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 374.5 Td (snapshot for future evaluation. It does not automatically retrain a model.) Tj ET
+0 0 0 rg
+0.12 0.32 0.24 rg
+BT /F2 13 Tf 56.0 348.5 Td (Algorithm at a glance) Tj ET
+0 0 0 rg
+0.95 0.96 0.94 rg
+52 207.4 491 122.0 re f
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 324.4 Td (Candidate crop for \(state, district, season\):) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 313.4 Td (  >= 3 positive crop-year yield observations) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 302.4 Td (  among the latest 5 available district crop-years) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 291.4 Td () Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 280.4 Td (Rank by:) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 269.4 Td (  1. descending median annual yield) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 258.4 Td (  2. descending number of reported years) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 247.4 Td (  3. most recent observation year) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 236.4 Td () Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 225.4 Td (Then apply explicit water-access exclusion for high-demand crops.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 205.4 Td (This algorithm is deterministic and explainable. It does not estimate causal) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 191.4 Td (soil effects, individual-farm yield, crop-success probability, or profit.) Tj ET
+0 0 0 rg
+0.65 0.68 0.66 RG 0.5 w
+56 42 m 539 42 l S
+0.30 0.34 0.31 rg
+BT /F1 8 Tf 56 27 Td (Annadata project guide | 21 Oct 2026) Tj ET
+BT /F1 8 Tf 479 27 Td (Page 7 of 12) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 28 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 16 0 R >>
+endobj
+18 0 obj
+<< /Length 4360 >>
+stream
+0.17 0.35 0.27 rg
+BT /F2 9 Tf 56 805 Td (ANNADATA | PROJECT ARCHITECTURE AND BUILD GUIDE) Tj ET
+0.77 0.82 0.78 RG 0.6 w
+56 794 m 539 794 l S
+0 0 0 rg
+0.12 0.32 0.24 rg
+BT /F2 19 Tf 56.0 762.0 Td (4. Data, security, and product decisions) Tj ET
+0 0 0 rg
+0.12 0.32 0.24 rg
+BT /F2 13 Tf 56.0 720.5 Td (Data evidence and limitations) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 696.4 Td (- The district dataset contains historical district, season, crop, and yield) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 682.4 Td (records, not farm IDs, farm-level soil values, irrigation quantity, input) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 668.4 Td (costs, or trial outcomes.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 650.4 Td (- The bundled records currently extend through crop-year 2022-23. Show or) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 636.4 Td (document source freshness so the evidence is not mistaken for current-season) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 622.4 Td (ground truth.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 604.4 Td (- The prototype classifier has undocumented N/P/K measurement compatibility) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 590.4 Td (and is not field validated. The current shortlist does not use it.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 572.4 Td (- Soil N/P/K and pH are optional and do not affect ranking. If supplied, they) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 558.4 Td (can be saved with a crop-trial record for later study.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 540.4 Td (- Unknown water demand remains unknown/not assessed.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 522.4 Td (- Historical yields are not expected returns. Profitability needs relevant) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 508.4 Td (validated price, cost, yield, and area inputs.) Tj ET
+0 0 0 rg
+0.12 0.32 0.24 rg
+BT /F2 13 Tf 56.0 482.4 Td (Security and privacy model) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 458.2 Td (- Supabase Auth identifies the signed-in user; FastAPI validates the bearer) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 444.2 Td (token.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 426.2 Td (- The API filters farm lookup by farm ID and user ID. RLS independently) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 412.2 Td (enforces ownership for farms, expenses, and crop trials.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 394.2 Td (- Soil reports are stored in a private bucket with user-folder policies and a) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 380.2 Td (10 MB PDF/JPG/PNG limit.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 362.2 Td (- Never place Supabase service-role secrets in browser code. VITE_* settings) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 348.2 Td (are bundled into the frontend and must be public configuration only.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 330.2 Td (- Keep credentials out of logs, source code, docs, screenshots, and generated) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 316.2 Td (reports.) Tj ET
+0 0 0 rg
+0.12 0.32 0.24 rg
+BT /F2 13 Tf 56.0 290.2 Td (Key schema entities) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 266.1 Td (- farms: owner, name, location, acres, soil type, water sources, crops,) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 252.1 Td (irrigation, optional soil-report path.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 234.1 Td (- farm_expenses: farm/user IDs, amount, category, date, optional crop and) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 220.1 Td (note.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 202.1 Td (- farm_crop_trials: crop, season, planting/harvest dates, yield amount/unit,) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 188.1 Td (optional soil values, farm and captured weather context.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 170.1 Td (- RLS policies scope user records and verify farm ownership for farm-linked) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 156.1 Td (rows.) Tj ET
+0 0 0 rg
+0.12 0.32 0.24 rg
+BT /F2 13 Tf 56.0 130.1 Td (Relevant implementation files) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 106.0 Td (- Frontend shell: frontend/src/App.tsx; Supabase client:) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 92.0 Td (frontend/src/lib/supabase.ts.) Tj ET
+0 0 0 rg
+0.65 0.68 0.66 RG 0.5 w
+56 42 m 539 42 l S
+0.30 0.34 0.31 rg
+BT /F1 8 Tf 56 27 Td (Annadata project guide | 21 Oct 2026) Tj ET
+BT /F1 8 Tf 479 27 Td (Page 8 of 12) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 28 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 18 0 R >>
+endobj
+20 0 obj
+<< /Length 987 >>
+stream
+0.17 0.35 0.27 rg
+BT /F2 9 Tf 56 805 Td (ANNADATA | PROJECT ARCHITECTURE AND BUILD GUIDE) Tj ET
+0.77 0.82 0.78 RG 0.6 w
+56 794 m 539 794 l S
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 770.0 Td (- Recommendation UI and types: frontend/src/CropRecommendation.tsx,) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 756.0 Td (CropRecommendationResults.tsx, frontend/src/lib/cropRecommendations.ts.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 738.0 Td (- API and ranking: ml_service/app/main.py, ml_service/app/yield_prediction.py,) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 724.0 Td (ml_service/app/weather_risk.py.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 706.0 Td (- Data limitations: ml_service/data/README.md. Database schema and policies:) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 692.0 Td (supabase/migrations/.) Tj ET
+0 0 0 rg
+0.65 0.68 0.66 RG 0.5 w
+56 42 m 539 42 l S
+0.30 0.34 0.31 rg
+BT /F1 8 Tf 56 27 Td (Annadata project guide | 21 Oct 2026) Tj ET
+BT /F1 8 Tf 479 27 Td (Page 9 of 12) Tj ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 28 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 20 0 R >>
+endobj
+22 0 obj
+<< /Length 4752 >>
+stream
+0.17 0.35 0.27 rg
+BT /F2 9 Tf 56 805 Td (ANNADATA | PROJECT ARCHITECTURE AND BUILD GUIDE) Tj ET
+0.77 0.82 0.78 RG 0.6 w
+56 794 m 539 794 l S
+0 0 0 rg
+0.12 0.32 0.24 rg
+BT /F2 19 Tf 56.0 762.0 Td (5. Interview presentation) Tj ET
+0 0 0 rg
+0.12 0.32 0.24 rg
+BT /F2 13 Tf 56.0 720.5 Td (45-60 second project pitch) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 696.4 Td ("Annadata is a farmer-facing web app built with React, TypeScript, Supabase, and) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 682.4 Td (a FastAPI service. It supports farmer authentication, farm profiles, crop) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 668.4 Td (recommendations, expense records, and private soil-report uploads. I designed) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 654.4 Td (the API to verify the user and farm ownership before serving farm-specific) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 640.4 Td (requests, while Supabase Row Level Security protects data at the database) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 626.4 Td (layer.") Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 608.4 Td ("For recommendations, I chose not to treat a prototype classifier with unclear) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 594.4 Td (NPK units as reliable farm science. Instead, the current system produces an) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 580.4 Td (explainable regional shortlist from district-season crop-yield history: it uses) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 566.4 Td (the median over the latest available crop-years, requires multiple observations,) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 552.4 Td (and shows the years and limitations. Soil results are optional and do not affect) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 538.4 Td (the ranking. Weather and market context are separate from the ranking, and) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 524.4 Td (crop-trial outcomes are captured for future evaluation rather than claimed as) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 510.4 Td (automatic model training.") Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 492.4 Td ("The important engineering decision was matching the strength of the) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 478.4 Td (recommendation to the quality of the data. A farm-specific ML model would be a) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 464.4 Td (later step, after collecting and validating farm-level planting, soil, water,) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 450.4 Td (cost, and harvest outcomes.") Tj ET
+0 0 0 rg
+0.12 0.32 0.24 rg
+BT /F2 13 Tf 56.0 424.4 Td (Architecture and decision questions) Tj ET
+0 0 0 rg
+0.12 0.32 0.24 rg
+BT /F2 13 Tf 56.0 392.2 Td (Why not use the existing classifier?) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 368.1 Td (Its input units and data provenance are not sufficiently established to match) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 354.1 Td (farmer lab measurements, and it is not known to be field validated. A confidence) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 340.1 Td (display could imply more evidence than exists. Regional history is limited, but) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 326.1 Td (traceable and honest about what it measures.) Tj ET
+0 0 0 rg
+0.12 0.32 0.24 rg
+BT /F2 13 Tf 56.0 300.1 Td (Why median and multiple years?) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 276.0 Td (Median reduces sensitivity to a single unusual year. Multiple observations avoid) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 262.0 Td (ranking from a single record. Latest available years are more relevant than an) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 248.0 Td (all-time average, although source freshness remains a limitation.) Tj ET
+0 0 0 rg
+0.12 0.32 0.24 rg
+BT /F2 13 Tf 56.0 222.0 Td (What does the rank mean?) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 197.8 Td (It is a sort order by reported district historical median yield, subject to) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 183.8 Td (minimum observations and explicit water-access exclusions. It is not a) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 169.8 Td (probability, causal effect, guarantee, or forecast for the user farm.) Tj ET
+0 0 0 rg
+0.12 0.32 0.24 rg
+BT /F2 13 Tf 56.0 143.8 Td (How is tenant isolation handled?) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 119.7 Td (The API validates the Supabase token and filters farm lookup by farm and user) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 105.7 Td (IDs; RLS enforces ownership at the database. Private files use a private bucket) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 91.7 Td (and user-scoped Storage policies.) Tj ET
+0 0 0 rg
+0.65 0.68 0.66 RG 0.5 w
+56 42 m 539 42 l S
+0.30 0.34 0.31 rg
+BT /F1 8 Tf 56 27 Td (Annadata project guide | 21 Oct 2026) Tj ET
+BT /F1 8 Tf 479 27 Td (Page 10 of 12) Tj ET
+endstream
+endobj
+23 0 obj
+<< /Type /Page /Parent 28 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 22 0 R >>
+endobj
+24 0 obj
+<< /Length 1054 >>
+stream
+0.17 0.35 0.27 rg
+BT /F2 9 Tf 56 805 Td (ANNADATA | PROJECT ARCHITECTURE AND BUILD GUIDE) Tj ET
+0.77 0.82 0.78 RG 0.6 w
+56 794 m 539 794 l S
+0 0 0 rg
+0.12 0.32 0.24 rg
+BT /F2 13 Tf 56.0 770.0 Td (How would you build a farm-level model?) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 745.9 Td (Collect consented, quality-controlled farm-season outcomes with standardized) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 731.9 Td (crop, soil units, dates, area, irrigation, inputs, location, and yield units.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 717.9 Td (Check missingness and selection bias, validate units, split evaluation by time) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 703.9 Td (and geography, compare baselines, measure crop-level error/calibration, and) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 689.9 Td (conduct prospective trials before surfacing predictions.) Tj ET
+0 0 0 rg
+0.65 0.68 0.66 RG 0.5 w
+56 42 m 539 42 l S
+0.30 0.34 0.31 rg
+BT /F1 8 Tf 56 27 Td (Annadata project guide | 21 Oct 2026) Tj ET
+BT /F1 8 Tf 479 27 Td (Page 11 of 12) Tj ET
+endstream
+endobj
+25 0 obj
+<< /Type /Page /Parent 28 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 24 0 R >>
+endobj
+26 0 obj
+<< /Length 4165 >>
+stream
+0.17 0.35 0.27 rg
+BT /F2 9 Tf 56 805 Td (ANNADATA | PROJECT ARCHITECTURE AND BUILD GUIDE) Tj ET
+0.77 0.82 0.78 RG 0.6 w
+56 794 m 539 794 l S
+0 0 0 rg
+0.12 0.32 0.24 rg
+BT /F2 19 Tf 56.0 762.0 Td (6. Roadmap and engineering talking points) Tj ET
+0 0 0 rg
+0.12 0.32 0.24 rg
+BT /F2 13 Tf 56.0 720.5 Td (Prioritized roadmap) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 696.4 Td (1. Data freshness/provenance: automate or document refresh; expose dataset) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 682.4 Td (version, latest crop-year, coverage, and retrieval date.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 664.4 Td (2. Complete core product flows: validate farm edit/delete and expenses; provide) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 650.4 Td (accessible loading, empty, and explicit failure states.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 632.4 Td (3. Improve outcome quality: capture standardized units, planted area, crop) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 618.4 Td (variety where appropriate, dates, irrigation, inputs, and verification state.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 600.4 Td (4. Add outcome reporting so farmers can inspect their own history without) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 586.4 Td (presenting small or biased samples as general agronomic truth.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 568.4 Td (5. Define baseline metrics and time-/region-aware evaluation before training or) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 554.4 Td (replacing the deterministic shortlist.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 536.4 Td (6. Production readiness: deploy, configure CORS/secrets, add rate limits and) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 522.4 Td (redacted structured logs, monitor providers, document migrations, and test) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 508.4 Td (backups/recovery.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 490.4 Td (7. Routing/accessibility: add explicit deep-link routes as navigation grows;) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 476.4 Td (test keyboard operation, labels, responsive layouts, and contrast.) Tj ET
+0 0 0 rg
+0.12 0.32 0.24 rg
+BT /F2 13 Tf 56.0 450.4 Td (Responsible product principles) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 426.2 Td (- Show evidence and observed years, not invented confidence scores.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 408.2 Td (- Separate regional history, current weather, observed market prices, and farm) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 394.2 Td (trial data.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 376.2 Td (- Treat unavailable data as unavailable, never as a success-shaped default.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 358.2 Td (- Explain exclusions and constraints, especially missing water access and) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 344.2 Td (stale/missing yield records.) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 68.0 326.2 Td (- Do not train a farm-level model until the labels and evaluation support it.) Tj ET
+0 0 0 rg
+0.12 0.32 0.24 rg
+BT /F2 13 Tf 56.0 300.2 Td (Local project map) Tj ET
+0 0 0 rg
+0.95 0.96 0.94 rg
+52 225.1 491 56.0 re f
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 276.1 Td (frontend/              React + TypeScript + Vite interface) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 265.1 Td (ml_service/app/        FastAPI API and crop/data logic) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 254.1 Td (ml_service/data/       Bundled datasets and data notes) Tj ET
+0 0 0 rg
+0.12 0.16 0.14 rg
+BT /F3 7.7 Tf 61.0 243.1 Td (supabase/migrations/   SQL schema, RLS, Storage policies) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 223.1 Td (For local startup, use the repository README and package scripts. Configure) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 209.1 Td (required Supabase/API settings in your own local environment; do not paste) Tj ET
+0 0 0 rg
+0 0 0 rg
+BT /F1 10 Tf 56.0 195.1 Td (secret values into this guide, source control, or public client-side code.) Tj ET
+0 0 0 rg
+0.65 0.68 0.66 RG 0.5 w
+56 42 m 539 42 l S
+0.30 0.34 0.31 rg
+BT /F1 8 Tf 56 27 Td (Annadata project guide | 21 Oct 2026) Tj ET
+BT /F1 8 Tf 479 27 Td (Page 12 of 12) Tj ET
+endstream
+endobj
+27 0 obj
+<< /Type /Page /Parent 28 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 26 0 R >>
+endobj
+28 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R] /Count 12 >>
+endobj
+29 0 obj
+<< /Type /Catalog /Pages 28 0 R >>
+endobj
+30 0 obj
+<< /Title (Annadata Project Architecture and Build Guide) /Author (Annadata project team) /Subject (Application architecture, data decisions, and continuation prompt) >>
+endobj
+xref
+0 31
+0000000000 65535 f 
+0000000015 00000 n 
+0000000112 00000 n 
+0000000214 00000 n 
+0000000309 00000 n 
+0000002537 00000 n 
+0000002684 00000 n 
+0000003483 00000 n 
+0000003630 00000 n 
+0000011583 00000 n 
+0000011730 00000 n 
+0000012723 00000 n 
+0000012872 00000 n 
+0000018489 00000 n 
+0000018638 00000 n 
+0000019659 00000 n 
+0000019808 00000 n 
+0000024452 00000 n 
+0000024601 00000 n 
+0000029014 00000 n 
+0000029163 00000 n 
+0000030202 00000 n 
+0000030351 00000 n 
+0000035156 00000 n 
+0000035305 00000 n 
+0000036412 00000 n 
+0000036561 00000 n 
+0000040779 00000 n 
+0000040928 00000 n 
+0000041062 00000 n 
+0000041113 00000 n 
+trailer
+<< /Size 31 /Root 29 0 R /Info 30 0 R >>
+startxref
+41299
+%%EOF
